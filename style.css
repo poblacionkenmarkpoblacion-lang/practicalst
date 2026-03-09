@@ -1,0 +1,55 @@
+body{
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color: #333;
+}
+
+h1{
+    text-align: center;
+    color: darkblue;
+}
+
+h2{
+    color: darkred;
+}
+
+.profile{
+    text-align: center;
+}
+
+img{
+    border-radius: 10px;
+    border: 3px solid black;
+}
+
+table{
+    width: 60%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td{
+    border: 1px solid black;
+}
+
+th, td{
+    padding: 10px;
+    text-align: center;
+}
+
+#goal{
+    background-color: lightyellow;
+    padding: 15px;
+    margin-top: 20px;
+    border: 2px solid orange;
+}
+
+a{
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover{
+    color: red;
+}
